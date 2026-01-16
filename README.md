@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there 👋 I'm Anshul Rana!
 
-<!--
-**ranaanshul554/ranaanshul554** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
+I'm passionate about learning, building cool things, and collaborating with developers around the world.
 
-Here are some ideas to get you started:
+### 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 💻 I love exploring new technologies and contributing to open-source projects.
+* 🌱 Currently learning and growing every day.
+* 🤝 Always open to collaboration and new ideas.
+
+### 🛠️ Skills & Tools
+
+**Frontend:** React.js, HTML5, CSS3, JavaScript (ES6+), Responsive Design
+
+**Backend:** Java, Node.js, Python, PHP, REST APIs
+
+**Databases:** MySQL, SQL
+
+**Tools:** Git, GitHub, VS Code
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ranaanshul554&show_icons=true&theme=radical" height="180" alt="Anshul's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranaanshul554&layout=compact&theme=radical" height="180" alt="Top Languages" />
+</div>
+
+### 📫 Connect with Me
+
+* **LinkedIn:** [Anshul Rana](https://www.linkedin.com/in/anshul-rana-0704102a7)
+* **Email:** [ranaanshul554@gmail.com](mailto:ranaanshul554@gmail.com)
+
+### ⚡ Fun Facts
+
+* I enjoy coding, learning, and meeting new people.
+* I love playing chess and traveling to new places!
+* Passionate about building full-stack projects like my Sweet Shop System.
